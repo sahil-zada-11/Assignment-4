@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Form</title>
+</head>
+<body>
+    <style>
+        h1{
+            color: blue;
+            background-color: antiquewhite;
+            text-shadow: 100px;
+            text-align:left;
+        }
+        label{
+            color: rgb(71, 79, 75);
+            background-color: aliceblue;
+            text-align: left;
+        }
+        input{
+            color: brown;
+            background-color: rgb(127, 144, 255);
+            text-align: left;
+        }
+    </style>
+
+    <h1>EMPLOYEE FORM</h1>
+
+    <form>
+
+        <label for="fname">First Name:</label>
+        <input type="text" id="fname" name="fname">
+        <br><br>
+
+        <label for="lname">Last Name:</label>
+        <input type="text" id="lname" name="lname">
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+         
+        <input type="radio" id="others" name="gender" value="others">
+        <label for="others">others</label>
+        <br><br>
+
+        <label for="eid">Employee ID:</label>
+        <input type="text" id="eid" name="eid">
+        <br><br>
+
+        <label for="designation">Designation:</label>
+        <input type="text" id="designation" name="designation">
+        <br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone">
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
